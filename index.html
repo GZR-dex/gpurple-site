@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GPurple Studio | Design e desenvolvimento de sites e lojas virtuais</title>
+    <title>GPurple Studio | Sites e lojas virtuais que trazem clientes</title>
+    <link rel="canonical" href="https://gmatheusux.github.io/Gpurple/">
     <meta name="description" content="Estúdio de design e desenvolvimento. Sites, lojas e landing pages que trazem clientes, feitos pelo mesmo time do primeiro rascunho ao site no ar.">
     <meta name="theme-color" content="#0B0A14">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -16,6 +17,33 @@
     <meta property="og:title" content="GPurple Studio | Seu negócio é bom. Seu site precisa provar isso.">
     <meta property="og:description" content="Quem desenha o seu site também programa. Sites e lojas que trazem clientes.">
     <meta property="og:image" content="https://gmatheusux.github.io/Gpurple/assets/img/marca/g-3d.jpg">
+
+    <!-- Dados estruturados (Organization e WebSite) para mecanismos de busca -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://gmatheusux.github.io/Gpurple/#organizacao",
+          "name": "GPurple Studio",
+          "url": "https://gmatheusux.github.io/Gpurple/",
+          "logo": "https://gmatheusux.github.io/Gpurple/assets/img/marca/logo-gpurple.svg",
+          "email": "gmbarros@gpurpledesign.com.br",
+          "description": "Estúdio de design e desenvolvimento de sites, lojas virtuais e landing pages.",
+          "address": {"@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR"},
+          "areaServed": "Brasil"
+        },
+        {
+          "@type": "WebSite",
+          "name": "GPurple Studio",
+          "url": "https://gmatheusux.github.io/Gpurple/",
+          "inLanguage": "pt-BR",
+          "publisher": {"@id": "https://gmatheusux.github.io/Gpurple/#organizacao"}
+        }
+      ]
+    }
+    </script>
 
     <!-- Tipografia: Montserrat (títulos) e Inter (texto) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -520,6 +548,7 @@
                                 </button>
                                 <a href="mailto:gmbarros@gpurpledesign.com.br?subject=Novo%20projeto&amp;body=Ol%C3%A1%2C%20GPurple!%0A%0AMeu%20nome%20%C3%A9%20%0ASite%20(se%20tiver)%3A%20%0AO%20que%20eu%20gostaria%20de%20melhorar%3A%20%0A">ou escreva do seu e-mail</a>
                             </div>
+                            <p class="contato-email__aviso">Seu nome, e-mail, site e mensagem são enviados pelo Formspree, um serviço de envio de formulários, e usados só para responder você. <a href="privacidade.html">Como tratamos seus dados</a>.</p>
                             <p class="contato-email__status" role="status" aria-live="polite" data-contato-status></p>
                         </form>
                     </div>
